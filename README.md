@@ -4,6 +4,11 @@ An interactive C inventory manager. Commands add, delete, display, and sort entr
 
 Completed as part of the Epitech Barcelona minor.
 
+## Techniques covered
+
+- Command dispatch for adding, removing, displaying, and sorting inventory entries.
+- Linked-list storage and sorting of inventory records.
+
 ## Build and run
 
 From the repository root in a Linux shell, with Make and Clang installed:
